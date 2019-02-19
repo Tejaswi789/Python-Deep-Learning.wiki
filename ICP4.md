@@ -2,7 +2,9 @@
 ### Class id:2
 
 ### Python Deep Learning In Class Programming -4
-Task-1:
+
+# Task-1:
+
 Step by step procedure how code is built:
 
 1.First we implemented Naive Bayes theorem(based on probability) with the help of dataset(iris) provided.
@@ -12,8 +14,32 @@ Step by step procedure how code is built:
 Cross Validation:
 
  Cross validation(say binomial, gaussian,multinomial based on the requirement) and for test part multinomial funtion is applied on training data. Later predict function is used to predict values and model test is done for testing data and accuracy score is found out. 
+
+### CODE:
+
 ![](https://github.com/Tejaswi789/Python-Deep-Learning/blob/master/ICP4/images/1.JPG)
 
+### OUTPUT:
+
+The accuaracy is 0.9
+
+![](https://github.com/Tejaswi789/Python-Deep-Learning/blob/master/ICP4/images/2.JPG)
+
+# Task 2
+
+All the required packages are imported and downloaded dataset is read and given to the variable named iris. Using train_test_split method given data is divided into training and testing data. 
+
+### CODE
+
+![](https://github.com/Tejaswi789/Python-Deep-Learning/blob/master/ICP4/images/3.JPG)
+
+Using linear SVM model hence kernel is given as linear and evaluating the model based on training and testing part. 
+
+![](https://github.com/Tejaswi789/Python-Deep-Learning/blob/master/ICP4/images/4.JPG)
+
+### OUTPUT
+
+![](https://github.com/Tejaswi789/Python-Deep-Learning/blob/master/ICP4/images/5.JPG)
 
 
 
