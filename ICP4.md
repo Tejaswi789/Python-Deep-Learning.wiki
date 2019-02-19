@@ -43,6 +43,28 @@ The accuracy is 0.88
 
 ![](https://github.com/Tejaswi789/Python-Deep-Learning/blob/master/ICP4/images/5.JPG)
 
+# TASK-3
+
+
+
+After data is loaded and split into training and testing part model is done on training part. On that implemented svm 
+model on training data we predict and find out accuracy score for testing data. 
+
+### CODE:
+
+![](https://github.com/Tejaswi789/Python-Deep-Learning/blob/master/ICP4/images/6.JPG)
+
+
+### OUTPUT:
+
+In comparision rbf kernel svm is always MORE ACCURATE than linear SVM
+
+https://github.com/Tejaswi789/Python-Deep-Learning/blob/master/ICP4/images/7.JPG
+
+
+
+
+
 
 
 
