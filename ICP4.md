@@ -37,9 +37,13 @@ Using linear SVM model hence kernel is given as linear and evaluating the model 
 
 ![](https://github.com/Tejaswi789/Python-Deep-Learning/blob/master/ICP4/images/4.JPG)
 
+The accuracy is 0.88
+
 ### OUTPUT
 
 ![](https://github.com/Tejaswi789/Python-Deep-Learning/blob/master/ICP4/images/5.JPG)
+
+
 
 
 
