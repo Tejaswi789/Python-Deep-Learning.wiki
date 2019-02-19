@@ -59,7 +59,7 @@ model on training data we predict and find out accuracy score for testing data.
 
 In comparision rbf kernel svm is always MORE ACCURATE than linear SVM
 
-https://github.com/Tejaswi789/Python-Deep-Learning/blob/master/ICP4/images/7.JPG
+![](https://github.com/Tejaswi789/Python-Deep-Learning/blob/master/ICP4/images/7.JPG)
 
 
 
