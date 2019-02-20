@@ -62,6 +62,10 @@ In comparision rbf kernel svm is always MORE ACCURATE than linear SVM
 
 ![](https://github.com/Tejaswi789/Python-Deep-Learning/blob/master/ICP4/images/7.JPG)
 
+Using the Occam’s Razor  principle, prefer the simplest solution to your problem. Linear SVM is much faster to train that a nonlinear (like the RBF kernel), so the performance can greatly improve. If your data has already lots of features, or you know that it’s linearly separable, most of the times there’s no reason to use non linear kernels.
+
+However, if you analyze the performance of the linear case and the cross validation error isn’t low as you wanted, try the non linear kernels. The kernel trick in SVMs just maps the features of your dataset to a higher dimension space where the data is linearly separable.The iris data is having lot of features so RBF kernel is having high accuracy
+
 
 
 
